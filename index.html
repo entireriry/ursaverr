@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ursaver - Download Video TikTok Tanpa Watermark & HD</title>
+    <meta name="description" content="Simpan video TikTok favoritmu tanpa watermark dengan kualitas HD atau download lagu MP3-nya saja. Cepat, mudah, dan gratis!">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19.5898 6.6896C18.4998 6.5696 17.5198 6.0796 16.7398 5.3796C15.9598 4.6796 15.4298 3.7996 15.1798 2.7696V2H11.2398V15.6596C11.2398 16.5196 10.8998 17.3496 10.2898 17.9596C9.6798 18.5696 8.8498 18.9196 7.9898 18.9196C7.1298 18.9196 6.2998 18.5696 5.6898 17.9596C5.0798 17.3496 4.7398 16.5196 4.7398 15.6596C4.7398 14.7996 5.0798 13.9696 5.6898 13.3596C6.2998 12.7496 7.1298 12.3996 7.9898 12.3996C8.2498 12.4096 8.5198 12.4496 8.7698 12.5196V8.5996C8.5198 8.5596 8.2598 8.5396 7.9898 8.5396C6.1098 8.5396 4.3098 9.2896 2.9798 10.6196C1.6498 11.9496 0.899805 13.7496 0.899805 15.6296C0.899805 17.5096 1.6498 19.3096 2.9798 20.6396C4.3098 21.9696 6.1098 22.7196 7.9898 22.7196C9.8698 22.7196 11.6698 21.9696 12.9998 20.6396C14.3298 19.3096 15.0798 17.5096 15.0798 15.6296V10.2396C16.5198 11.0296 18.1598 11.4496 19.8298 11.4596V7.5296C19.7498 7.5296 19.6698 7.5296 19.5898 7.5296V6.6896Z" fill="#FF3B5C"/>
+                </svg>
+                <h1>Ursaver</h1>
+            </div>
+            <p class="greeting">Halo, Kak! 👋</p>
+            <h2 class="title">Simpan Video TikTok Favoritmu ✨</h2>
+            <p class="subtitle">Mau simpan video TikTok tanpa watermark atau cuma mau ambil lagunya aja buat ringtone? Tempel linknya di bawah ini, yuk! Cepat, gratis, dan pastinya HD. 🚀</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-wrapper">
+                <input type="text" id="tiktokUrl" placeholder="Salin dan tempel link TikTok di sini ya..." autocomplete="off">
+                <button id="pasteBtn" class="paste-btn" aria-label="Tempel link dari clipboard">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                </button>
+            </div>
+            <button id="searchBtn" class="btn-primary">
+                Cari Video 🔍
+            </button>
+            <p id="errorMessage" class="error-message"></p>
+        </section>
+
+        <!-- Loading State -->
+        <div id="loadingState" class="loading-state hidden">
+            <div class="spinner"></div>
+            <p>Tunggu sebentar ya, lagi cari videomu nih... 🏃‍♂️💨</p>
+        </div>
+
+        <!-- Result Section -->
+        <section id="resultSection" class="result-section hidden">
+            <div class="result-card">
+                <div class="video-preview">
+                    <img id="thumbnailImg" src="" alt="Thumbnail Video TikTok">
+                    <div class="author-info">
+                        <img id="authorAvatar" src="" alt="Avatar Kreator">
+                        <div class="author-text">
+                            <h3 id="authorName">Nama Kreator</h3>
+                            <p id="videoDesc">Deskripsi video akan muncul di sini...</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="action-area">
+                    <p class="success-text">Yayy! Videomu sudah ketemu nih 🎉<br>Mau simpan dalam format apa?</p>
+                    
+                    <div class="download-options">
+                        <button id="btnDownloadMp4" class="btn-download mp4">
+                            <span class="icon">🎥</span>
+                            <div class="btn-text">
+                                <strong>Download MP4 HD</strong>
+                                <span>Tanpa Watermark</span>
+                            </div>
+                        </button>
+                        
+                        <button id="btnDownloadMp3" class="btn-download mp3">
+                            <span class="icon">🎵</span>
+                            <div class="btn-text">
+                                <strong>Download MP3</strong>
+                                <span>Audio / Lagu Aja</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <p>Dibuat dengan ❤️ untuk mempermudah harimu.</p>
+            <p class="disclaimer">Ursaver tidak berafiliasi dengan TikTok. Segala hak cipta milik kreator asli.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
